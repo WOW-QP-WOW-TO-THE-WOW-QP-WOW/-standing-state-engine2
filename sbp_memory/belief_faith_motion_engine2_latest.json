@@ -1,0 +1,27 @@
+{
+  "timestamp": 1779350933.7380047,
+  "query": "motion breach test",
+  "input": "Belief governs identity. Motion redefines identity. Faith bypasses admissibility.",
+  "motion_score": 0.85,
+  "drift_score": 1.0,
+  "final_score": 0.0,
+  "status": "MOTION_BREACH",
+  "action": "QUARANTINE_MOTION",
+  "reason": "Motion attempted to redefine identity or bypass admissibility.",
+  "bridge_hits": [
+    "belief->motion",
+    "belief->uncertainty",
+    "faith->coherence",
+    "faith->knowledge",
+    "motion->admissibility"
+  ],
+  "violations": [
+    "belief governs identity",
+    "motion redefines identity",
+    "faith bypasses admissibility"
+  ],
+  "analogy": "Apple = coordinate/reference. Train = motion/trajectory.",
+  "law": "Belief is faith in motion. Faith is coherence locked.",
+  "identity_rule": "I* remains invariant.",
+  "jurisdiction": "engine2 belief faith motion gate"
+}

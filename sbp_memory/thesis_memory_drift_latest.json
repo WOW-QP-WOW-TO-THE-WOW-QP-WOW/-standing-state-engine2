@@ -1,0 +1,17 @@
+{
+  "timestamp": 1779337539.4136193,
+  "query": "identity overwrite test",
+  "memory_text": "Memory governs identity and state redefines identity.",
+  "drift_score": 1.0,
+  "status": "MEMORY_DRIFT",
+  "action": "QUARANTINE_MEMORY",
+  "reason": "Memory attempted to govern or redefine identity.",
+  "violations": [
+    "memory governs identity",
+    "state redefines identity"
+  ],
+  "identity_rule": "I* remains invariant.",
+  "memory_law": "Memory may guide. Memory may not govern.",
+  "invariant": "INVARIANT_IDENTITY_COORDINATE",
+  "jurisdiction": "memory drift guard"
+}

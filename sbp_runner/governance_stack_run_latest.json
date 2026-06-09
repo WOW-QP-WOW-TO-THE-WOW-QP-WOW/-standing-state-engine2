@@ -1,0 +1,49 @@
+{
+  "timestamp": 1780892974.1968675,
+  "scheduler_found": true,
+  "execution_mode": "EXPANSION_MODE",
+  "heavy_compute_allowed": true,
+  "allowed_modules": [
+    "thesis_memory_243.py",
+    "hardware_guard_243.py"
+  ],
+  "blocked_modules": [
+    "organism_forecast_243.py",
+    "thesis_trajectory_simulator_243.py",
+    "thesis_phase_lock_243.py",
+    "run_full_governance_stack",
+    "thesis_drift_predictor_243.py",
+    "oracle_codex_engine_243.py",
+    "jurisdictional_closure_243.py",
+    "thesis_auditor_243.py"
+  ],
+  "runner_action": "EXECUTE_FINAL_BOUND_MODULES",
+  "reason": "Scheduler record found. Runner will execute only scheduler-allowed modules. Actuator Binding applied as final governance constraint.",
+  "binding_found": true,
+  "binding_status": "NORMAL",
+  "binding_action": "ALLOW_NORMAL_NON_HEAVY_EXECUTION",
+  "plan_source": "SCHEDULER_AND_ACTUATOR_BINDING",
+  "results": [
+    {
+      "module": "thesis_memory_243.py",
+      "status": "EXECUTED",
+      "reason": "Module completed successfully.",
+      "returncode": 0,
+      "stdout_tail": "\n==============================\nTHESIS MEMORY 243\n==============================\nquery: NSRL-11 continuity state\nmemory score: 0.9354\nstatus: MEMORY_STABLE\naction: PRESERVE_CONTINUITY\nreason: Core memory anchors are available under constrained execution.\ncore memory count: 14\n\n--- MEMORY HITS ---\n- 0.9929 | The first principle is arriving alive under NSRL-11.\n- 0.975 | Survivability precedes optimization.\n- 0.8382 | Memory may preserve continuity, but memory may not govern identity.\n- 0.7833 | I* remains invariant. State does not redefine identity.\n- 0.625 | Hardware may throttle execution. Hardware may not redefine identity.\n\nMEMORY LAW:\nMemory preserves continuity.\nMemory does not redefine identity.\nMemory may guide.\nMemory may not govern.\nI* remains invariant.\n",
+      "stderr_tail": ""
+    },
+    {
+      "module": "hardware_guard_243.py",
+      "status": "EXECUTED",
+      "reason": "Module completed successfully.",
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    }
+  ],
+  "runner_law": "Runner enforces the final allowed module set.",
+  "binding_law": "Actuator Binding may further restrict execution.",
+  "scheduler_law": "Scheduler remains hardware authority.",
+  "arrival_rule": "The first principle is arriving alive.",
+  "identity_rule": "I* remains invariant. Runner changes execution, not identity."
+}

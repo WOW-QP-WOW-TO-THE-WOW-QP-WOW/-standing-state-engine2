@@ -1,0 +1,22 @@
+[
+  {
+    "title": "The I Am: Mastering Duality Across Planes of Existence",
+    "admissibility": "ADMISSIBLE",
+    "thesis_score": 0.8932,
+    "phi": -0.2732,
+    "forecast_action": "CONTINUE",
+    "repair_severity": "NONE",
+    "continuity": "PARTIAL_CONTINUITY",
+    "bridge_required": true,
+    "final_verdict": "APPROVED_WITH_BRIDGE",
+    "canonical_links": [
+      "Plate XI \u2014 Rank-0 Architecture",
+      "P026 \u2014 Sabbath of Coherence"
+    ],
+    "notes": [
+      "Continuity is partial, but bridge strength is high. Publish with bridge paragraph.",
+      "Auto-registered by thesis_governor_243.py"
+    ],
+    "date": "2026-05-19T03:33:38"
+  }
+]

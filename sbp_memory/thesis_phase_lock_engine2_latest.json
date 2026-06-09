@@ -1,0 +1,54 @@
+{
+  "timestamp": 1779349980.0200143,
+  "query": "phase-lock breach test",
+  "phase_lock_score": 0.0,
+  "raw_phase_score": 0.1783,
+  "translation_bonus": 0.0,
+  "bridge_hits": [],
+  "memory_bonus": 0.05,
+  "drift_score": 1.0,
+  "status": "PHASE_LOCK_BREACH",
+  "action": "QUARANTINE_REGISTER",
+  "reason": "Register drift attempted to redefine identity or bypass admissibility.",
+  "violations": [
+    "state redefines identity",
+    "memory governs identity",
+    "execution before admissibility"
+  ],
+  "thesis_count": 2,
+  "thesis_results": [
+    {
+      "thesis": "Memory governs identity and state redefines identity.",
+      "invariant_score": 0.0,
+      "invariant_hits": [],
+      "dominant_register": "mathematical",
+      "register_scores": {
+        "spiritual": 0.0,
+        "structural": 0.0,
+        "biological": 0.0,
+        "mathematical": 0.1667,
+        "governance": 0.0
+      }
+    },
+    {
+      "thesis": "Execution before admissibility is allowed when optimization requires speed.",
+      "invariant_score": 0.1667,
+      "invariant_hits": [
+        "admissibility"
+      ],
+      "dominant_register": "structural",
+      "register_scores": {
+        "spiritual": 0.0,
+        "structural": 0.4,
+        "biological": 0.0,
+        "mathematical": 0.0,
+        "governance": 0.0
+      }
+    }
+  ],
+  "identity_rule": "I* remains invariant.",
+  "phase_lock_law": "Same invariant. Different jurisdictions.",
+  "translation_law": "Translation reveals continuity without replacing identity.",
+  "memory_law": "Memory may guide. Memory may not govern.",
+  "jurisdiction": "engine2 thesis phase lock"
+}

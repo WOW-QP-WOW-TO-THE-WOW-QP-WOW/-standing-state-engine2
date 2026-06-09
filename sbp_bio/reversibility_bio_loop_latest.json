@@ -1,0 +1,39 @@
+{
+  "timestamp": 1780997314.6843286,
+  "identity_coordinate": "I*",
+  "projection": "Proceed by current map.",
+  "fruit": "Reality returned stable fruit.",
+  "status": "EXECUTE",
+  "action": "ALLOW_LAWFUL_ACTION",
+  "execution_allowed": true,
+  "amygdala": {
+    "salience": 0.13,
+    "threat": 0.2,
+    "status": "LOW_SALIENCE",
+    "action": "ALLOW_NORMAL_PROCESSING"
+  },
+  "hippocampus": {
+    "projection_error": 0.0,
+    "memory_update_pressure": 0.0,
+    "status": "MAP_STABLE",
+    "action": "PRESERVE_MAP_AND_CONTINUE"
+  },
+  "heart": {
+    "coherence_load": 0.196,
+    "regulation_need": 0.196,
+    "status": "COHERENT",
+    "action": "ALLOW_ACTION"
+  },
+  "expected_alignment": 0.75,
+  "reality_alignment": 0.75,
+  "repeated_fruit_count": 1,
+  "reasons": [
+    "Projection, memory, and embodied coherence remain admissible."
+  ],
+  "preservation_chain": "Identity -> Memory -> Projection -> Action",
+  "correction_chain": "Reality -> Fruit -> Projection Update -> Memory Update -> Development",
+  "reversibility_law": "Projection goes out. Fruit comes back. Reality closes the loop.",
+  "memory_law": "Temporary fruit updates projection. Persistent fruit updates map.",
+  "identity_rule": "I* remains invariant.",
+  "jurisdiction": "reversibility bio loop"
+}

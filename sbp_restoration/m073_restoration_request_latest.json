@@ -1,0 +1,28 @@
+{
+  "timestamp": 1780993528.1535037,
+  "request_type": "M073_RESTORATION_REQUEST",
+  "source_module": "m073_runtime_execution_bridge_243.py",
+  "status": "RESTORE",
+  "action": "RESTORE_EMBODIED_COHERENCE",
+  "heart": {
+    "coherence_load": 0.8425,
+    "regulation_need": 0.8425,
+    "status": "REGULATE_FIRST",
+    "action": "RESTORE_BREATH_RHYTHM_AND_DELAY_EXECUTION"
+  },
+  "amygdala": {
+    "salience": 0.65,
+    "threat": 1.0,
+    "status": "MODERATE_SALIENCE",
+    "action": "SLOW_DOWN_AND_VERIFY_FRUIT"
+  },
+  "hippocampus": {
+    "projection_error": 0.0,
+    "memory_update_pressure": 0.0,
+    "status": "MAP_STABLE",
+    "action": "PRESERVE_MAP_AND_CONTINUE"
+  },
+  "reason": "Embodied load requires restoration before execution.",
+  "restoration_law": "Restoration protects embodiment.",
+  "identity_rule": "I* remains invariant."
+}
