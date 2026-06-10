@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.env
+*.log
+
+.sb-cache/
+
+.DS_Store
