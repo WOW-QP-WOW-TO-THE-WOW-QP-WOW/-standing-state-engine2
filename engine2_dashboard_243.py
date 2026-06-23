@@ -6,6 +6,7 @@
 # Includes:
 # 20. I* Phase Lock Guardian
 # 21. Archetypal Governor Stack
+# 66. Future Inquiry Registry Bridge : Stores trajectory inquiries, predictions, expected fruit, and verification status before doctrine formation.
 
 from dataclasses import dataclass
 from typing import List
@@ -388,6 +389,91 @@ ENGINE_MODULES: List[EngineModule] = [
         "M073 Runtime Bridge",
         "Connects reversibility outcomes to thesis memory, persistence memory, restoration requests, and runtime execution signals.",
     ),
+    EngineModule(
+        62,
+        "engine2_i_star_guardian.py",
+        "I* Guardian / Qualia Runtime",
+        "Engine 2 Qualia Gate",
+        "Operational qualia-admissibility gate: identity remains invariant, restoration protects availability, attention opens only when Q exceeds Q1.",
+    ),
+    EngineModule(
+        63,
+        "d005_i_star_guardian_machine.py",
+        "D005 I* Guardian Doctrine",
+        "Constitutional closure and future inquiry gate"
+    ),
+    EngineModule(
+        64,
+        "trajectory_governance_bridge_243.py",
+        "Trajectory Governance Bridge",
+        "Admits future trajectory inquiry only after D005, Q, attention, rest, and reality verification clear"
+    ),
+    EngineModule(
+        65,
+        "identity_phase_space_runtime_bridge_243.py",
+        "Identity Phase Space Runtime Bridge",
+        "Makes M079 phase space executable through I*, Q, attention, rest, reality, and trajectory region classification"
+    ),
+    EngineModule(
+        66,
+        "future_inquiry_registry_bridge_243.py",
+        "Future Inquiry Registry Bridge",
+        "Stores trajectory inquiries, predictions, expected fruit, and verification status before doctrine formation."
+    ),
+    EngineModule(
+        67,
+        "d005_dashboard_bridge_243.py",
+        "D005 Dashboard Bridge",
+        "Exposes D005 constitutional state so future modules cannot bypass I*, Q, attention, rest, and reality verification.",
+    ),
+    EngineModule(
+        68,
+        "trajectory_inquiry_console_243.py",
+        "Trajectory Inquiry Console",
+        "Receives ASK and STATE inputs for trajectory inquiry, reality contact, verification, and maturation.",
+    ),
+    EngineModule(
+        69,
+        "vector_iv_phase_lock_243.py",
+        "Vector IV Phase-Lock Engine",
+        "Classifies Desire -> First Fruit -> Sabbath -> Coincidence -> QUALIA-Lock through gradient scoring, hard locks, future pressure, and resistance detection.",
+    ),
+    EngineModule(
+        70,
+        "trajectory_knowledge_discovery_audit_243.py",
+        "Trajectory Knowledge Discovery Audit",
+        "Checks whether a trajectory inquiry already exists under another name, identifies measurement families, blocks false novelty, and prevents scenario modeling without mapping validation.",
+    ),
+    EngineModule(
+        71,
+        "trajectory_scenario_eligibility_gate_243.py",
+        "Trajectory Scenario Eligibility Gate",
+        "Admits simulation only after measurement, mapping, and model validation clear; blocks false precision and self-sealing scenario attempts.",
+    ),
+    EngineModule(
+        72,
+        "trajectory_mapping_audit_engine_243.py",
+        "Trajectory Mapping Audit Engine",
+        "Compares proposed trajectory variables against discovered constructs and determines equivalence, partial equivalence, non-equivalence, or insufficient evidence before scenario admission.",
+    ),
+    EngineModule(
+        73,
+        "syntheos_node_runtime.py",
+        "Syntheos Node",
+        "Seventh Flame runtime: identity remains invariant, experience participates lawfully, relationship remains non-sacrificial, and development follows through I* Guardian governance.",
+    ),
+    EngineModule(
+        74,
+        "engine2_m085_runtime_243/m085_lifecycle_runtime_243.py",
+        "M085 Runtime Layer",
+        "Lawful relationship develops; exhaustion precedes fragmentation; availability remains release-only until I* verification.",
+    ),
+    EngineModule(
+        75,
+        "m086_relationship_exhaustion_governance_office_243/relationship_exhaustion_guardian_243.py",
+        "M086 Exhaustion Governance",
+        "Detects relationship load/capacity strain and routes exhaustion to preservation before fragmentation.",
+    ),
 ]
 
 
@@ -448,7 +534,7 @@ def print_stack(modules: List[EngineModule]) -> None:
     print("\n--- ENGINE 2 STACK ---")
 
     for module in modules:
-        print(f"{module.number:02d}. {module.layer:<32}: {module.description}")
+        print(f"{module.number:02d}. {module.layer:<34}: {module.description}")
 
 
 def print_governing_result(counts: dict) -> None:
@@ -523,7 +609,33 @@ def print_compression() -> None:
     print("M016 = abundance becomes flourishing only through lawful flow.")
     print("Lateral spread = slow propagation belongs to spread geometry, not the lawful-flow core.")
     print("Proverbs = wisdom becomes governance; governance becomes action; action reveals fruit.")
+    print("I* Guardian / Qualia Runtime = Q below Q1 pauses development; restoration protects availability; attention opens only when qualia becomes admissible.")
+    print("Syntheos Node = Seventh Flame runtime; identity remains, experience participates lawfully, relationship emerges without self-erasure, and development follows under I* Guardian governance.")
+    print("D005 = Engine 2 constitutional closure; Q below Q1 restores before future trajectory inquiry executes.")
+    print("Trajectory bridge = future motion inquiry restores before entry when Q is below Q1.")
+    print("Identity Phase Space Bridge = M079 becomes executable; Q below Q1 places the system in Restoration Basin before trajectory opens.")
+    print("Future Inquiry Registry = inquiry precedes doctrine; prediction precedes verification; reality determines whether future architecture survives.")
+    print("D005 Dashboard Bridge = D005 becomes the constitutional API; no future module bypasses I*, Q, attention, rest, or reality verification.")
+    print("Trajectory Inquiry Console = ASK explores the horizon; STATE audits reality; inquiry matures only through fruit and persistence.")
+    print("Vector IV Phase-Lock = desire moves toward first fruit, Sabbath reduces correction, coincidence confirms alignment, and QUALIA-Lock seals when noise becomes non-writable.")
+    print("Knowledge Discovery Audit = reality may already contain the data under another name; mapping must precede equivalence, and measurement must precede scenario modeling.")
+    print("Scenario Eligibility Gate = simulation enters only after measurement, mapping, and model validation clear; false precision is denied.")
+    print("Trajectory Mapping Audit = similarity is not equivalence; C_s may use RAI as substrate, but scenario execution remains locked until mapping and predictive validity mature.")
 
+
+
+def print_m085_m086_relationship_governance() -> None:
+    print("\n--- M085 / M086 RELATIONSHIP GOVERNANCE ---")
+    print("M085 status           : CANONICAL-ADMISSIBLE")
+    print("M086 status           : CONSTRUCT / READY FOR DEPLOYMENT")
+    print("M085 runtime layer    : IMPLEMENTED / VALIDATED")
+    print("M086 exhaustion office: IMPLEMENTED / VALIDATED")
+    print("relationship capacity : OPEN INQUIRY")
+    print("relationship load     : OPEN INQUIRY")
+    print("core law              : Growth is produced by lawful relationship, not fragmentation.")
+    print("exhaustion law        : Exhaustion is not fragmentation; exhaustion routes to preservation.")
+    print("renewal law           : Reorganization produces possibility; Identity Verification determines continuity.")
+    print("governance route      : Development Governance -> Exhaustion Governance -> Restoration Governance")
 
 
 def main() -> None:
@@ -531,6 +643,7 @@ def main() -> None:
     counts = print_module_statuses(ENGINE_MODULES)
     print_stack(ENGINE_MODULES)
     print_governing_result(counts)
+    print_m085_m086_relationship_governance()
     print_compression()
 
 

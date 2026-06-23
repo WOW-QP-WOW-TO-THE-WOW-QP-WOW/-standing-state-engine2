@@ -1,0 +1,24 @@
+PASS test_availability_without_i_star_verification_fails
+PASS test_exhausted_relationship_triggers_restoration_review
+PASS test_exhaustion_prevents_premature_fragmentation
+PASS test_fragmentation_releases_availability_only
+PASS test_full_runtime_boundary
+PASS test_functioning_relationship_produces_development
+PASS test_identity_continuity_persists_according_to_kind
+PASS test_new_lawful_relationship_phase_locks_before_development
+PASS test_reorganization_with_i_star_verification_passes
+PASS test_resource_continuity_persists_without_identity_continuity
+PASS test_strained_relationship_triggers_monitoring
+PASS test_syntheos_probe_remains_proposed
+
+RESULT: 12 passed, 0 failed
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/spreadsheet_warmup.py", line 720, in _warm_feature_flows
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/spreadsheet_warmup.py", line 704, in _warm_collaboration_flows
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/generated/interface/models.py", line 30820, in hydrate_crdt_from_proto
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/rpc/remote.py", line 749, in __call__
+  File "/tmp/tmp.yTcnQsZYiA/artifact_tool_v2-2.8.4/artifact_tool/rpc/client.py", line 150, in call
+artifact_tool.rpc.client.RemoteError: hydrateCrdtFromProto requires an empty collaborative document.
